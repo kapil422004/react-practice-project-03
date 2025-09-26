@@ -1,0 +1,10 @@
+function TotalScore(){
+    return(
+        <div>
+            <h1>0</h1>
+            <p>Total score</p>
+        </div>
+    )
+}
+
+export default TotalScore;
